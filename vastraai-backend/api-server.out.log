@@ -1,4 +1,31 @@
-INFO:     127.0.0.1:50916 - "GET /health HTTP/1.1" 200 OK
-INFO:     127.0.0.1:50918 - "POST /recommend HTTP/1.1" 200 OK
-INFO:     127.0.0.1:50919 - "POST /recommend HTTP/1.1" 200 OK
-INFO:     127.0.0.1:51346 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51554 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51572 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51582 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51602 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51648 - "OPTIONS /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51648 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:51682 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51705 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51721 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51731 - "GET /recommend HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:51730 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51732 - "GET /scan HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:51733 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51745 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51754 - "GET /recommend HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:51753 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51755 - "GET /scan HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:51756 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51773 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51813 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51841 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51841 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51849 - "GET /scan HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:51848 - "GET /recommend HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:51850 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51859 - "OPTIONS /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51859 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:51879 - "POST /scan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51888 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51889 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51968 - "POST /recommend HTTP/1.1" 200 OK
